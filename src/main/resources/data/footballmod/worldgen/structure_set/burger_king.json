@@ -1,0 +1,13 @@
+{
+  "structures": [
+    { "structure": "footballmod:burger_king", "weight": 1 }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 16,
+    "separation": 6,
+    "salt": 1857345299,
+    "frequency": 0.7,
+    "frequency_reduction_method": "default"
+  }
+}
